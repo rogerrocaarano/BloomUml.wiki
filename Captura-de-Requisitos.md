@@ -51,6 +51,43 @@ de negocio específica.
 
 ## Modelo de Casos de Uso
 
+### Actores
+
+**1. Usuario**
+
+**Tipo:** Actor Primario.
+
+**Descripción:** Es el actor principal del sistema. Representa a cualquier persona autenticada que inicia activamente los casos de uso para realizar un trabajo. Es el rol que toma un usuario cuando quiere crear un proyecto, editar un diagrama o generar código.
+
+Casos de Uso Clave (Iniciador):
+
+* CU013-CU016: Realiza las operaciones de Autenticación (Iniciar sesión, Registrarse, etc.).
+* CU001: Gestiona los Diagramas de Clase (crear, eliminar, renombrar).
+* CU002: Gestiona los Colaboradores (añadir o quitar personas de un proyecto).
+* CU004: Importa diagramas desde una imagen.
+* CU005: Descarga el código fuente del proyecto.
+* CU008, CU009: Gestiona (crea, modifica, elimina) Clases y Relaciones manualmente.
+* CU010: Gestiona el diagrama usando comandos de IA.
+
+**2. Colaborador**
+
+**Tipo:** Actor Secundario.
+
+**Descripción:** Representa a otro usuario autenticado que está trabajando (o tiene acceso) al mismo proyecto o diagrama. Este actor no inicia los casos de uso de edición o notificación, sino que es afectado por ellos. Su rol es pasivo, siendo el receptor de las actualizaciones en tiempo real para mantener su vista sincronizada.
+
+Casos de Uso Clave (Receptor):
+
+* CU003 - Notificar adición como colaborador: Es notificado (probablemente por correo o una alerta interna) cuando un "Usuario" lo añade a un proyecto.
+* CU012 - Notificar cambios en diagrama: Recibe las actualizaciones en tiempo real (sincronización) cuando el "Usuario" modifica el diagrama.
+
+### Relación entre los Actores
+
+* Es importante entender que un "Colaborador" es también un "Usuario".
+* La distinción en los diagramas de casos de uso es sobre el rol que juegan en una interacción específica:
+* Si "Roger" edita una clase, en ese momento él actúa como "Usuario" (Actor Primario).
+* Si "Ana" está viendo el mismo diagrama, en ese momento ella actúa como "Colaborador" (Actor Secundario) porque su pantalla se actualiza automáticamente (recibe la notificación de CU012).
+* Si un minuto después "Ana" añade una relación, ella se convierte en la "Usuario" (Actor Primario) y "Roger" pasa a ser el "Colaborador" (Actor Secundario) que recibe el cambio.
+
 ### Gestión de proyectos UML
 
 <img width="853" height="633" alt="image" src="https://github.com/user-attachments/assets/747de435-8e93-499c-8825-699781986378" />
