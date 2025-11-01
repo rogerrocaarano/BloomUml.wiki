@@ -4,7 +4,7 @@
 
 ### Diagramador de clases UML
 
-<img width="883" height="714" alt="image" src="https://github.com/user-attachments/assets/4a4c5e80-8611-4ce1-a035-7b7241423796" />
+<img width="1026" height="699" alt="image" src="https://github.com/user-attachments/assets/b5b18409-6e4f-4280-88c9-0d569b5924d4" />
 
 ### Autenticación
 
