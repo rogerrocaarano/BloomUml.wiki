@@ -1,5 +1,3 @@
-## Modelo de casos de Uso
-
 ### Gestión de proyectos UML
 
 <img width="853" height="633" alt="image" src="https://github.com/user-attachments/assets/747de435-8e93-499c-8825-699781986378" />
